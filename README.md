@@ -1,8 +1,12 @@
 # Small Business Storefront
 
-\<p align="center">   \<strong>A simple e-commerce storefront for small businesses.\</strong>   \<br />   Building customizable online stores to help local businesses sell their products online. \</p>
+**A simple e-commerce storefront for small businesses.**
 
-\<p align="center">   \<a href="[https://gouthamcpmkr.github.io/small-business-storefront](https://gouthamcpmkr.github.io/small-business-storefront)">     \<img src="[https://img.shields.io/badge/Live_Demo-Visit_Website-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live_Demo-Visit_Website-2ea44f?style=for-the-badge)" alt="Live Demo" />   \</a>   \<a href="[https://github.com/gouthamcpmkr/Ecommerce-Frontend-Template](https://github.com/gouthamcpmkr/Ecommerce-Frontend-Template)">     \<img src="[https://img.shields.io/badge/Source_Code-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/Source_Code-GitHub-black?style=for-the-badge\&logo=github)" alt="Source Code" />   \</a>   \<img src="[https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)" alt="In Development" /> \</p>
+Building customizable online stores to help local businesses sell their products online.
+
+
+\
+
 
 ---
 
@@ -37,6 +41,4 @@ The current project includes a storefront interface with product listings, cart 
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Built and maintained by \<a href="[https://github.com/gouthamcpmkr](https://github.com/gouthamcpmkr)">Goutham C P\</a>.\</sub>
-\</p>
+\<p align="center">   Built and maintained by [Goutham C P]\([https://github.com/gouthamcpmkr](https://github.com/gouthamcpmkr)). \</p>
