@@ -1,0 +1,58 @@
+/* Styles: Design Tokens & CSS Variables */
+:root {
+  /* Brand Palette */
+  --color-primary: #e23744;
+  --color-primary-dark: #c52835;
+  --color-primary-light: #fff1f2;
+  --color-primary-surface: #fdf2f2;
+
+  /* Secondary & Neutral Tones */
+  --color-secondary: #1e2022;
+  --color-secondary-muted: #5d5e61;
+  --color-tertiary: #059669;
+  --color-tertiary-light: #ecfdf5;
+
+  /* Canvas & Surface Colors */
+  --color-bg: #f8f6f2;
+  --color-surface: #ffffff;
+  --color-surface-dim: #efeeea;
+  --color-surface-variant: #e4e2de;
+  --color-text-main: #1b1c1a;
+  --color-text-muted: #5b403f;
+
+  /* Dietary & Badges */
+  --color-veg: #16a34a;
+  --color-nonveg: #dc2626;
+  --color-amber: #d97706;
+  --color-amber-light: #fef3c7;
+
+  /* Footer Colors */
+  --color-footer-bg: #1c1b1f;
+  --color-footer-card: #242122;
+
+  /* Borders & Dividers */
+  --color-border: #e7e5e0;
+
+  /* Typography */
+  --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing Tokens */
+  --space-xs: 0.25rem;  /* 4px */
+  --space-sm: 0.5rem;   /* 8px */
+  --space-md: 1rem;     /* 16px */
+  --space-lg: 1.25rem;  /* 20px */
+  --space-xl: 1.75rem;  /* 28px */
+
+  /* Border Radii */
+  --radius-sm: 0.25rem; /* 4px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 1rem;    /* 16px */
+  --radius-xl: 1.75rem; /* 28px */
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(30, 32, 34, 0.06);
+  --shadow-md: 0 4px 12px -2px rgba(30, 32, 34, 0.08);
+  --shadow-lg: 0 10px 25px -5px rgba(30, 32, 34, 0.12);
+  --shadow-float: 0 -4px 20px rgba(0, 0, 0, 0.15);
+}

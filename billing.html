@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Billing & Checkout | Zaikaa Food Delivery</title>
+  <meta name="description" content="Complete your order billing, details, and safe checkout at Zaikaa, Park Street, Kolkata.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Google Material Symbols Outlined -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/billing.css">
+</head>
+<body>
+  <div class="page-container">
+    
+    <!-- Billing Banner / Header Header -->
+    <header class="billing-header">
+      <div class="site-content">
+        <div class="billing-header-inner">
+          <div class="header-left-group">
+            <a href="cart.html" class="header-back-btn" aria-label="Back to Cart">
+              <span class="material-symbols-outlined">arrow_back</span>
+            </a>
+            <div class="header-title-meta">
+              <h1 class="header-title">Billing</h1>
+              <p class="header-subtitle">
+                <span class="material-symbols-outlined">storefront</span>
+                <span class="current-address-text">Zaikaa • Park Street • 2.1 km</span>
+              </p>
+            </div>
+          </div>
+          
+          <div class="header-badge-pill">
+            <span class="material-symbols-outlined">verified_user</span>
+            <span>100% Safe Checkout</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="site-content billing-main">
+      <div class="billing-grid">
+        
+        <!-- LEFT COLUMN: Customer Form, Address & Payment Options -->
+        <div class="billing-left-col">
+          
+          <!-- Your Details Card -->
+          <div class="billing-card">
+            <div class="billing-card-header">
+              <div class="section-accent-bar"></div>
+              <h2 class="section-title">Your details</h2>
+            </div>
+            
+            <form class="details-form" onsubmit="event.preventDefault();">
+              <!-- Full Name Input -->
+              <div class="form-group">
+                <label for="inputFullName" class="form-label">Full name</label>
+                <div class="input-wrapper">
+                  <span class="material-symbols-outlined input-icon">person</span>
+                  <input id="inputFullName" class="form-input" type="text" value="Aarav Sharma" placeholder="Enter full name" required>
+                </div>
+              </div>
+              
+              <!-- Phone & Email Grid -->
+              <div class="form-row-grid">
+                <div class="form-group">
+                  <label for="inputPhone" class="form-label">Phone</label>
+                  <div class="input-wrapper">
+                    <span class="material-symbols-outlined input-icon">call</span>
+                    <input id="inputPhone" class="form-input" type="tel" value="+91 98300 12345" placeholder="Phone number" required>
+                  </div>
+                </div>
+                
+                <div class="form-group">
+                  <label for="inputEmail" class="form-label">Email</label>
+                  <div class="input-wrapper">
+                    <span class="material-symbols-outlined input-icon">mail</span>
+                    <input id="inputEmail" class="form-input" type="email" value="aarav@mail.com" placeholder="Email address" required>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: Order Summary, Price Breakdown & Pay Button -->
+        <div class="billing-right-col">
+          
+          <div class="billing-card sticky-summary-card">
+            <span class="summary-meta-label">Total to be paid</span>
+            
+            <div class="summary-grand-header">
+              <span id="grandTotalAmount" class="grand-total-val">₹520</span>
+              <span id="taxesBadgeMeta" class="taxes-badge-meta">CGST &amp; SGST (5%) • 3 items</span>
+            </div>
+
+            <!-- Itemized Order Items Breakdown -->
+            <div id="billingItemsContainer" class="billing-items-list">
+              <!-- Dynamically populated from appState -->
+              <div class="billing-item-row">
+                <span class="diet-dot nonveg"></span>
+                <span class="item-name-qty">Kolkata Chicken Dum Biryani × 1</span>
+                <span class="item-price-val">₹320</span>
+              </div>
+              <div class="billing-item-row">
+                <span class="diet-dot veg"></span>
+                <span class="item-name-qty">Paneer Tikka Kathi Roll × 1</span>
+                <span class="item-price-val">₹130</span>
+              </div>
+              <div class="billing-item-row">
+                <span class="diet-dot veg"></span>
+                <span class="item-name-qty">Firni Sweet Pot × 1</span>
+                <span class="item-price-val">₹70</span>
+              </div>
+              <div class="billing-fee-row">
+                <span>Convenience fee</span>
+                <span id="calcConvenienceFee" class="fee-price-val">₹4.99</span>
+              </div>
+            </div>
+
+            <!-- Primary Checkout / Pay Button -->
+            <div class="pay-cta-block">
+              <button id="payNowBtn" class="btn-pay-now" type="button" onclick="handleExecutePayment()">
+                <span class="material-symbols-outlined btn-lock-icon">lock</span>
+                <span id="payBtnText">Pay now • ₹520</span>
+              </button>
+              <p class="pay-gateway-note">UPI • Netbanking via Razorpay</p>
+            </div>
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Global Brand Footer (Matching Stitch & index/cart pages) -->
+    <footer class="main-footer" data-purpose="brand-footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand-meta">
+            <div class="footer-brand">
+              <div class="footer-logo-mark">Z</div>
+              <h3 class="footer-title">Zaikaa</h3>
+            </div>
+            <p class="footer-desc">Hot, fast &amp; honest food. 11am – 11pm, all days. Park Street, Kolkata. Handcrafted culinary specialties prepared fresh for every craving.</p>
+          </div>
+          
+          <div class="footer-contacts">
+            <div class="footer-contact-item">
+              <span class="material-symbols-outlined">call</span>
+              <a href="tel:+919830012345">+91 98300 12345</a>
+            </div>
+            <div class="footer-contact-item">
+              <span class="material-symbols-outlined">mail</span>
+              <a href="mailto:hello@zaikaa.in">hello@zaikaa.in</a>
+            </div>
+            <div class="footer-contact-item">
+              <span class="material-symbols-outlined">location_on</span>
+              <span>12 Park Street, Kolkata 700016</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2024 Zaikaa Foodworks Pvt. Ltd. All rights reserved.</p>
+          <div class="footer-pills">
+            <a href="#" class="footer-pill">
+              <span class="material-symbols-outlined pill-icon">help_outline</span>
+              <span>Help</span>
+            </a>
+            <span class="footer-pill">
+              <span class="material-symbols-outlined pill-icon text-tertiary">verified</span>
+              <span>FSSAI Lic. 123456</span>
+            </span>
+            <a href="#" class="footer-pill highlight">
+              <span class="material-symbols-outlined pill-icon">star</span>
+              <span>Rate us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/state.js"></script>
+  <script src="js/billing.js"></script>
+</body>
+</html>
