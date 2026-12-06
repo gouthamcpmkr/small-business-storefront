@@ -4,7 +4,6 @@
 
 Building customizable online stores to help local businesses sell their products online.
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Website-2ea44f?style=for-the-badge)](https://gouthamcpmkr.github.io/small-business-storefront)
 [![Source Code](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/gouthamcpmkr/Ecommerce-Frontend-Template)
 ![Status](https://img.shields.io/badge/STATUS-In_Development-orange?style=for-the-badge)
 
